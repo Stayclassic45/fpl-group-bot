@@ -372,9 +372,9 @@
   },
   "lineup_gw": 14,
   "reminder_gw": 13,
-  "result_gw": 12,
+  "result_gw": 13,
   "season": {
-    "gws": 1,
-    "safe_ahead": 1
+    "gws": 2,
+    "safe_ahead": 2
   }
 }
