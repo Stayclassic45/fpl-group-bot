@@ -627,7 +627,7 @@
     }
   },
   "lineup_gw": 16,
-  "reminder_gw": 15,
+  "reminder_gw": 16,
   "result_gw": 15,
   "season": {
     "gws": 4,
